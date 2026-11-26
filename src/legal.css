@@ -1,3 +1,5 @@
+@import "./footer-credit.css";
+
 @font-face {
   font-family: "Tilda Sans";
   src: url("/assets/tilda-sans.woff2") format("woff2");

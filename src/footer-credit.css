@@ -1,0 +1,38 @@
+.footer-credit {
+  grid-column: 1 / -1;
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid rgb(255 255 255 / 12%);
+  color: rgb(255 255 255 / 64%);
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: right;
+}
+
+.site-footer .footer-credit {
+  height: auto;
+  margin-top: 32px;
+}
+
+.footer-credit a {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-credit a:hover {
+  text-decoration-thickness: 2px;
+}
+
+.footer-credit a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+@media (max-width: 720px) {
+  .footer-credit {
+    text-align: left;
+  }
+}
